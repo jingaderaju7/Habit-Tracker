@@ -1,0 +1,72 @@
+{
+  "habit_20260331205557_1127": {
+    "id": "habit_20260331205557_1127",
+    "name": "Exercise",
+    "category": "Fitness",
+    "color": "#e74c3c",
+    "created_at": "2026-03-31T20:55:57.628702"
+  },
+  "habit_20260331205557_8314": {
+    "id": "habit_20260331205557_8314",
+    "name": "Read 30 mins",
+    "category": "Learning",
+    "color": "#3498db",
+    "created_at": "2026-03-31T20:55:57.975435"
+  },
+  "habit_20260331205558_5498": {
+    "id": "habit_20260331205558_5498",
+    "name": "Meditation",
+    "category": "Wellness",
+    "color": "#9b59b6",
+    "created_at": "2026-03-31T20:55:58.354611"
+  },
+  "habit_20260331205558_1724": {
+    "id": "habit_20260331205558_1724",
+    "name": "Drink 8 glasses",
+    "category": "Health",
+    "color": "#2ecc71",
+    "created_at": "2026-03-31T20:55:58.956235"
+  },
+  "habit_20260331205559_4734": {
+    "id": "habit_20260331205559_4734",
+    "name": "Journal Writing",
+    "category": "Mindfulness",
+    "color": "#f39c12",
+    "created_at": "2026-03-31T20:55:59.632171"
+  },
+  "habit_20260331205600_2407": {
+    "id": "habit_20260331205600_2407",
+    "name": "Exercise",
+    "category": "Fitness",
+    "color": "#e74c3c",
+    "created_at": "2026-03-31T20:56:00.465902"
+  },
+  "habit_20260331205603_4903": {
+    "id": "habit_20260331205603_4903",
+    "name": "Read 30 mins",
+    "category": "Learning",
+    "color": "#3498db",
+    "created_at": "2026-03-31T20:56:03.517031"
+  },
+  "habit_20260331205606_2398": {
+    "id": "habit_20260331205606_2398",
+    "name": "Meditation",
+    "category": "Wellness",
+    "color": "#9b59b6",
+    "created_at": "2026-03-31T20:56:06.600254"
+  },
+  "habit_20260331205609_3581": {
+    "id": "habit_20260331205609_3581",
+    "name": "Drink 8 glasses",
+    "category": "Health",
+    "color": "#2ecc71",
+    "created_at": "2026-03-31T20:56:09.114423"
+  },
+  "habit_20260331205612_6936": {
+    "id": "habit_20260331205612_6936",
+    "name": "Journal Writing",
+    "category": "Mindfulness",
+    "color": "#f39c12",
+    "created_at": "2026-03-31T20:56:12.606831"
+  }
+}
